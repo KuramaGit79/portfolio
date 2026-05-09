@@ -10,7 +10,7 @@ function Projects() {
       title: 'Todo App',
       desc: 'Task manager with localStorage persistence',
       tech: ['HTML', 'CSS', 'JavaScript'],
-      link: '#'
+      link: 'https://todo-app-eight-gilt-65.vercel.app/'
     },
     
     {
