@@ -13,6 +13,12 @@ function Projects() {
       link: '#'
     },
     {
+    title: 'Portfolio Website',
+    desc: 'Personal portfolio built with React showcasing all projects',
+    tech: ['React', 'CSS', 'Vercel'],
+    link: 'https://portfolio-ochre-xi-855wjrgiva.vercel.app/'
+    },
+    {
       title: 'Quiz App',
       desc: 'Interactive quiz with score tracking',
       tech: ['HTML', 'CSS', 'JavaScript'],
