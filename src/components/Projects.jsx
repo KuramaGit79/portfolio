@@ -12,12 +12,7 @@ function Projects() {
       tech: ['HTML', 'CSS', 'JavaScript'],
       link: '#'
     },
-    {
-    title: 'Portfolio Website',
-    desc: 'Personal portfolio built with React showcasing all projects',
-    tech: ['React', 'CSS', 'Vercel'],
-    link: 'https://portfolio-ochre-xi-855wjrgiva.vercel.app/'
-    },
+    
     {
       title: 'Quiz App',
       desc: 'Interactive quiz with score tracking',
@@ -41,6 +36,12 @@ function Projects() {
       desc: 'Full stack app with React, Node.js and Supabase',
       tech: ['React', 'Node.js', 'SQL', 'Supabase'],
       link: 'https://products-frontend-git-main-kuramagit79s-projects.vercel.app/'
+    },
+    {
+    title: 'Portfolio Website',
+    desc: 'Personal portfolio built with React showcasing all projects',
+    tech: ['React', 'CSS', 'Vercel'],
+    link: 'https://portfolio-ochre-xi-855wjrgiva.vercel.app/'
     },
   ];
 
